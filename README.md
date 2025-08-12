@@ -2,8 +2,6 @@
 
 A smart travel packing app that generates personalized packing lists based on your destination, dates, and local weather conditions. Built with Next.js, TypeScript, and a beautiful outdoor-themed UI.
 
-![PackPlanner Demo](https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80)
-
 ## ✨ Features
 
 ### 🎯 **Smart Packing Lists**
