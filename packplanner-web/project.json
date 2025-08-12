@@ -1,0 +1,9 @@
+{
+  "name": "packplanner-web",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packplanner-web",
+  "projectType": "application",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project packplanner-web --web",
+  "targets": {}
+}

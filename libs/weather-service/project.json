@@ -1,0 +1,20 @@
+{
+  "name": "weather-service",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/weather-service/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/weather-service",
+        "tsConfig": "libs/weather-service/tsconfig.lib.json",
+        "packageJson": "libs/weather-service/package.json",
+        "main": "libs/weather-service/src/index.ts",
+        "assets": ["libs/weather-service/*.md"]
+      }
+    }
+  }
+}
